@@ -1,0 +1,31 @@
+# [Eibar · Kalez Kale](https://atella232.github.io/eibar-jugar/)
+
+En Untzaga, pulsa **F** para subir o bajar. Usa **WASD** para caminar o conducir, **R** para recolocar el coche y **Esc** para ver los controles. En móvil usa la palanca y los botones.
+
+## Cartografía y fotografía aérea
+
+### OpenStreetMap
+
+**© Colaboradores de OpenStreetMap** · [Derechos de autor y atribución](https://www.openstreetmap.org/copyright) · [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
+
+Se han proyectado y recortado la [relación municipal de Eibar](https://www.openstreetmap.org/relation/342896), [Untzaga plaza](https://www.openstreetmap.org/way/4359116), los ejes, huellas, cursos de agua, ferrocarril, topónimos, árboles y equipamientos. Se consultó [Overpass](https://ovp.dresel.systems/). El [extracto del País Vasco de Geofabrik](https://download.geofabrik.de/europe/spain/pais-vasco.html) sirve como alternativa y se verificó en una copia separada. Ambos proceden de OpenStreetMap. Los nombres locales y variantes se conservan según las etiquetas del extracto.
+
+### geoEuskadi
+
+**Eusko Jaurlaritza / Gobierno Vasco. geoEuskadi** · [Reconocimiento 3.0](https://creativecommons.org/licenses/by/3.0/) según las [condiciones de cartografía básica y ortofotos](https://www.euskadi.eus/informacion/productos-de-cartografia-basica-y-ortofotos/web01-a3lurme0/es/).
+
+- [Malla cartográfica oficial](https://www.geo.euskadi.eus/cartografia/DatosDescarga/Cartografia_Basica/Mallas_Cartograficas/Hojas_Cartografia.zip) para elegir las hojas intersectadas.
+- [Modelo digital del terreno de 2017](https://www.geo.euskadi.eus/geonetwork/srv/spa/metadata.show?uuid=md_IDEEu_MDT_LIDAR_2017_es) de 1 m. Se ha recortado, remuestreado y modificado localmente para apoyar calles, campos y agua.
+- [Modelos digitales de elevaciones](https://www.geo.euskadi.eus/modelo-digital-elevaciones-1-metro-del-pais-vasco/webgeo00-dataset/es/) y [diferencia MDS − MDT de 2012](https://www.geo.euskadi.eus/lidar/DatosDescarga/MDE/HISTORICOS/MDE_LIDAR_2012_ETRS89/Resta_MDS_MDT/). Se han estimado alturas de algunas cubiertas y perfiles de viaductos a partir de las muestras del vuelo histórico.
+- [Ortofoto de 2025 y composición infrarroja](https://www.geo.euskadi.eus/webgeo00-content/es/contenidos/noticia/orto_2025/es_def/index.shtml), recortes UTM obtenidos a 2 m por píxel del [WMS de ortofotos](https://www.geo.euskadi.eus/WMS_ORTOARGAZKIAK?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities). Se estiman áreas de vegetación y tonos de tejados. La imagen RGB se reduce y ajusta en color para las laderas lejanas en `public/world/valley.jpg`.
+
+### b5m · Edificios de Gipuzkoa
+
+**© Gipuzkoa Provincial Council · Gipuzkoako Foru Aldundia · Diputación Foral de Gipuzkoa** · [b5m](https://b5m.gipuzkoa.eus/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Se consultaron el [conjunto INSPIRE de edificios](https://b5m.gipuzkoa.eus/web5000/es/conjuntos-datos/edificios-inspire), su [catálogo ATOM](https://b5m.gipuzkoa.eus/inspire/download/buildings.xml) y los [metadatos específicos de licencia](https://b5m.gipuzkoa.eus/metadata_inspire/ES.GFA.BU.MD.xml). Estos últimos recogen CC BY-SA 4.0 y advierten que esta información no tiene categoría de cartografía oficial a efectos de certificación.
+
+Se han reordenado ejes, recortado polígonos, cruzado huellas con OSM y generado volúmenes a partir de alturas y plantas. El material adaptado de este conjunto conserva su atribución y la licencia CC BY-SA 4.0. Los campos `osm`, `official` y `origin` permiten identificar la procedencia de cada volumen.
+
+
+Los datos derivados de OpenStreetMap se ofrecen bajo ODbL 1.0. Las adaptaciones de b5m se ofrecen bajo CC BY-SA 4.0. Los recursos de la partida se pueden descargar en [world](world/). Los archivos con extensión .gzip se descomprimen con gzip -dc. Los sectores son GLB con Meshopt y los datos de calles y colisiones usan JSON.
