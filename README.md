@@ -1,6 +1,6 @@
 # [Eibar · Kalez Kale](https://atella232.github.io/eibar-jugar/)
 
-En Untzaga, pulsa **F** para subir o bajar. Usa **WASD** para caminar o conducir, **R** para recolocar el coche y **Esc** para ver los controles. En móvil usa la palanca y los botones.
+Mueve el ratón para mirar sin hacer clic. En Untzaga, pulsa **F** para subir o bajar. Usa **WASD** para caminar o conducir, **R** para recolocar el coche y **Esc** para ver los controles. En móvil usa la palanca y los botones.
 
 ## Cartografía y fotografía aérea
 
