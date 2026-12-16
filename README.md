@@ -2,6 +2,8 @@
 
 Mueve el ratón para mirar sin hacer clic. En Untzaga, pulsa **F** para subir o bajar. Usa **WASD** para caminar o conducir, **R** para recolocar el coche y **Esc** para ver los controles. En móvil usa la palanca y los botones.
 
+Pulsa **J** para abrir las actividades: taxi, reparto a pie, contrarreloj (también con tu propio recorrido), garaje e historial. **M** abre el mapa con el GPS.
+
 ## Cartografía y fotografía aérea
 
 ### OpenStreetMap
@@ -24,6 +26,8 @@ Se han proyectado y recortado la [relación municipal de Eibar](https://www.open
 **© Gipuzkoa Provincial Council · Gipuzkoako Foru Aldundia · Diputación Foral de Gipuzkoa** · [b5m](https://b5m.gipuzkoa.eus/) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Se consultaron el [conjunto INSPIRE de edificios](https://b5m.gipuzkoa.eus/web5000/es/conjuntos-datos/edificios-inspire), su [catálogo ATOM](https://b5m.gipuzkoa.eus/inspire/download/buildings.xml) y los [metadatos específicos de licencia](https://b5m.gipuzkoa.eus/metadata_inspire/ES.GFA.BU.MD.xml). Estos últimos recogen CC BY-SA 4.0 y advierten que esta información no tiene categoría de cartografía oficial a efectos de certificación.
+
+Los números de los portales salen de las [direcciones postales oficiales](https://b5m.gipuzkoa.eus/inspire/download/addresses.xml) de la misma fuente (1.533 en la caja, consultadas el 16 de diciembre de 2026): a cada puerta le corresponde la dirección en cuyo contorno cae. Donde no hay dirección oficial se usa el número que OpenStreetMap da al edificio.
 
 Se han reordenado ejes, recortado polígonos, cruzado huellas con OSM y generado volúmenes a partir de alturas y plantas. El material adaptado de este conjunto conserva su atribución y la licencia CC BY-SA 4.0. Los campos `osm`, `official` y `origin` permiten identificar la procedencia de cada volumen.
 
