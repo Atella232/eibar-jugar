@@ -28,4 +28,14 @@ Se consultaron el [conjunto INSPIRE de edificios](https://b5m.gipuzkoa.eus/web50
 Se han reordenado ejes, recortado polígonos, cruzado huellas con OSM y generado volúmenes a partir de alturas y plantas. El material adaptado de este conjunto conserva su atribución y la licencia CC BY-SA 4.0. Los campos `osm`, `official` y `origin` permiten identificar la procedencia de cada volumen.
 
 
+## Fachadas leídas edificio a edificio
+
+Las plantas, los huecos, los balcones, los materiales y los colores de más de 700 edificios se leyeron a ojo y se describieron a mano en `scripts/build-world/fichas/`. Cada ficha indica su fuente y su grado de seguridad. Ninguna fotografía ni textura recortada de ellas forma parte del juego, y los rótulos de los comercios son inventados.
+
+- Fotogramas de calle de colaboradores de [KartaView](https://kartaview.org/), de 2014 a 2024, con licencia CC BY-SA 4.0.
+- Fotografías de colaboradores de [Panoramax](https://panoramax.openstreetmap.es/), de 2020 a 2026, con licencia CC BY-SA 4.0.
+- Fotografías de [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Eibar), cada una con su autor y su licencia.
+- En muchas calles casi no había fotografías abiertas: Toribio Etxebarria, Egogain, Otaola, Urki, Polonia Etxeberria, Juan Antonio Mogel, parte de Untzaga, Jardiñeta, Muzategi, Pagaegi, Julian Etxeberria, Romualdo Galdos, Santaiñes, San Kristobal, Zezenbide, Fray Martin Mallea, Ubitxa y otras. Esas fachadas se interpretaron mirando Google Street View en el navegador en diciembre de 2026, sin guardar imágenes en el proyecto. Sus fichas llevan la fuente `mirada 2026-12-16`.
+- La forma de once calles del centro (carriles, aparcamiento, pasos, contenedores, árboles) se midió en la ortofoto de 2025 de geoEuskadi a 25 cm por píxel y se comparó con las fotografías de KartaView.
+
 Los datos derivados de OpenStreetMap se ofrecen bajo ODbL 1.0. Las adaptaciones de b5m se ofrecen bajo CC BY-SA 4.0. Los recursos de la partida se pueden descargar en [world](world/). Los archivos con extensión .gzip se descomprimen con gzip -dc. Los sectores son GLB con Meshopt y los datos de calles y colisiones usan JSON.
