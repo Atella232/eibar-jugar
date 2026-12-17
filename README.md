@@ -2,7 +2,7 @@
 
 Mueve el ratón para mirar sin hacer clic. En Untzaga, pulsa **F** para subir o bajar. Usa **WASD** para caminar o conducir, **R** para recolocar el coche y **Esc** para ver los controles. En móvil usa la palanca y los botones.
 
-Pulsa **J** para abrir las actividades: taxi, reparto a pie, contrarreloj (también con tu propio recorrido), garaje e historial. **M** abre el mapa con el GPS.
+Pulsa **J** para abrir las actividades: taxi, reparto a pie, contrarreloj (también con tu propio recorrido), garaje e historial. Dentro de Taxi está **Mad Taxi** y dentro de Reparto, **Crazy Repartos**: un reloj que baja y solo sube con cada viaje o entrega. **M** abre el mapa con el GPS.
 
 ## Cartografía y fotografía aérea
 
