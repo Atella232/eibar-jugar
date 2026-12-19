@@ -1,5 +1,7 @@
 # [Eibar · Kalez Kale](https://atella232.github.io/eibar-jugar/)
 
+Pulsa **V**, toca el **ojo** o usa la **cruceta abajo** para alternar entre primera y tercera persona a pie y al volante. Mantén **C** o **R3** para mirar atrás en el coche.
+
 Mueve el ratón para mirar sin hacer clic. En Untzaga, pulsa **F** para subir o bajar. Usa **WASD** para caminar o conducir, **R** para recolocar el coche y **Esc** para ver los controles. En móvil usa la palanca y los botones.
 
 Pulsa **J** para abrir las actividades: taxi, reparto a pie, más de setenta contrarrelojes (de un esprint de 400 m a la subida a Arrate, y también con tu propio recorrido), garaje e historial. Dentro de Taxi está **Mad Taxi** y dentro de Reparto, **Crazy Repartos**: un reloj que baja y solo sube con cada viaje o entrega. **M** abre el mapa con el GPS.
@@ -11,6 +13,12 @@ Pulsa **J** para abrir las actividades: taxi, reparto a pie, más de setenta con
 **© Colaboradores de OpenStreetMap** · [Derechos de autor y atribución](https://www.openstreetmap.org/copyright) · [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 
 Se han proyectado y recortado la [relación municipal de Eibar](https://www.openstreetmap.org/relation/342896), [Untzaga plaza](https://www.openstreetmap.org/way/4359116), los ejes, huellas, cursos de agua, ferrocarril, topónimos, árboles y equipamientos. Se consultó [Overpass](https://ovp.dresel.systems/). El [extracto del País Vasco de Geofabrik](https://download.geofabrik.de/europe/spain/pais-vasco.html) sirve como alternativa y se verificó en una copia separada. Ambos proceden de OpenStreetMap. Los nombres locales y variantes se conservan según las etiquetas del extracto.
+
+### Comercios y hostelería
+
+Los nombres y las ubicaciones proceden de los nodos de OpenStreetMap y de la [guía Erosi Eibarren](https://erosieibarren.eus/es/direktorioa/). En `src/world/comercios.ts`, cada referencia indica el nodo OSM (`node/`) o la ficha del directorio (`erosi/`). La asignación a un escaparate es aproximada cuando varios negocios comparten dirección. Los locales pueden cambiar de nombre o de actividad.
+
+Se consultaron fotografías del directorio, entre ellas las de [Guridi Rugby](https://erosieibarren.eus/es/listing/guridi-rugby-bar/), [Akara](https://erosieibarren.eus/es/establecimiento/akara-taberna/), [Katu Kale](https://erosieibarren.eus/es/establecimiento/katu-kale-bar/), [Andia](https://erosieibarren.eus/es/establecimiento/andia-harategia/) y [Ongi Etorri](https://erosieibarren.eus/es/establecimiento/ongi-etorri/). Los carteles se dibujan con geometría y letras del juego. Las fotografías del directorio no se distribuyen en la partida.
 
 ### geoEuskadi
 
