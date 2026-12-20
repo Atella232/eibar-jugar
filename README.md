@@ -4,7 +4,7 @@ Pulsa **V**, toca el **ojo** o usa la **cruceta abajo** para alternar entre prim
 
 Mueve el ratón para mirar sin hacer clic. En Untzaga, pulsa **F** para subir o bajar. Usa **WASD** para caminar o conducir, **R** para recolocar el coche y **Esc** para ver los controles. En móvil usa la palanca y los botones.
 
-Pulsa **J** para abrir las actividades: taxi, reparto a pie, más de setenta contrarrelojes (de un esprint de 400 m a la subida a Arrate, y también con tu propio recorrido), garaje e historial. Las medallas dan estrellas, que abren coches, piezas y estilos: pintura, vinilos, llantas, alerones y neones. Con una botella de nitro montada, mantén **Mayús** (o **B** en el mando). Dentro de Taxi está **Mad Taxi** y dentro de Reparto, **Crazy Repartos**: un reloj que baja y solo sube con cada viaje o entrega. **M** abre el mapa con el GPS.
+Pulsa **J** para abrir las actividades: taxi, reparto a pie, más de setenta contrarrelojes (de un esprint de 400 m a la subida a Arrate, y también con tu propio recorrido), garaje e historial. Las medallas dan estrellas, que abren coches, piezas y estilos: pintura, vinilos, llantas, alerones y neones. Con una botella de nitro montada, mantén **Mayús** (o **B** en el mando). Dentro de Taxi está **Mad Taxi** y dentro de Reparto, **Crazy Repartos**: un reloj que baja y solo sube con cada viaje o entrega. **M** abre el mapa con el GPS. En la pausa hay tres partidas que puedes elegir, guardar y borrar.
 
 ## Coches
 
