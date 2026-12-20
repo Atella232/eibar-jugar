@@ -6,6 +6,10 @@ Mueve el ratón para mirar sin hacer clic. En Untzaga, pulsa **F** para subir o 
 
 Pulsa **J** para abrir las actividades: taxi, reparto a pie, más de setenta contrarrelojes (de un esprint de 400 m a la subida a Arrate, y también con tu propio recorrido), garaje e historial. Las medallas dan estrellas, que abren coches y piezas. Con una botella de nitro montada, mantén **Mayús** (o **B** en el mando). Dentro de Taxi está **Mad Taxi** y dentro de Reparto, **Crazy Repartos**: un reloj que baja y solo sube con cada viaje o entrega. **M** abre el mapa con el GPS.
 
+## Coches
+
+Los diez coches se han dibujado para este juego a partir de sus medidas. Los nombres y los emblemas pertenecen a sus fabricantes. Es un proyecto personal sin ánimo de lucro y no tiene relación con ninguna de las marcas.
+
 ## Cartografía y fotografía aérea
 
 ### OpenStreetMap
@@ -13,6 +17,10 @@ Pulsa **J** para abrir las actividades: taxi, reparto a pie, más de setenta con
 **© Colaboradores de OpenStreetMap** · [Derechos de autor y atribución](https://www.openstreetmap.org/copyright) · [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 
 Se han proyectado y recortado la [relación municipal de Eibar](https://www.openstreetmap.org/relation/342896), [Untzaga plaza](https://www.openstreetmap.org/way/4359116), los ejes, huellas, cursos de agua, ferrocarril, topónimos, árboles y equipamientos. Se consultó [Overpass](https://ovp.dresel.systems/). El [extracto del País Vasco de Geofabrik](https://download.geofabrik.de/europe/spain/pais-vasco.html) sirve como alternativa y se verificó en una copia separada. Ambos proceden de OpenStreetMap. Los nombres locales y variantes se conservan según las etiquetas del extracto.
+
+### Coches
+
+Las carrocerías, las llantas y los emblemas de los diez coches son geometría dibujada para el juego a partir de las medidas de cada modelo. Los nombres y los emblemas pertenecen a sus fabricantes. Es un proyecto personal sin ánimo de lucro y no tiene relación con ninguna de las marcas.
 
 ### Comercios y hostelería
 
